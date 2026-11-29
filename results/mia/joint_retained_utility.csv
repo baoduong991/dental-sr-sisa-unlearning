@@ -1,0 +1,4 @@
+mode,forgotten_class,test_radiographs,retained_test_crops,forgotten_test_crops,retained_accuracy,retained_macro_f1,forgotten_class_prediction_rate_after,forgotten_class_probability_after,pre_unlearning_metrics,scratch_agreement
+original,8,6,162,16,0.2345679012345679,0.22722700295130435,0.0,not in output class space,NOT AVAILABLE in stored post-only NPZ,verified in metrics.csv; scratch prediction arrays not saved
+bicubic_x4,8,6,162,16,0.2654320987654321,0.27465529509460246,0.0,not in output class space,NOT AVAILABLE in stored post-only NPZ,verified in metrics.csv; scratch prediction arrays not saved
+proposed_sr,8,6,162,16,0.22839506172839505,0.22646710945059678,0.0,not in output class space,NOT AVAILABLE in stored post-only NPZ,verified in metrics.csv; scratch prediction arrays not saved

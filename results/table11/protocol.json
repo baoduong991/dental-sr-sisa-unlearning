@@ -1,0 +1,29 @@
+{
+  "source": "Secondpart.rar extracted in R3_Table10_run/dataset",
+  "model": "Table10 base.py fixed-prior class-disjoint SISA; StandardScaler + LogisticRegression(C=0.1,max_iter=2000,solver=lbfgs,random_state=42)",
+  "groups": [
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      3,
+      6,
+      8
+    ]
+  ],
+  "removal_order": [
+    8,
+    6,
+    3
+  ],
+  "features": "original grayscale tooth crop 64x64, 4096 pixel features",
+  "evaluation": "held-out test tooth crops with removed classes excluded; macro-F1 over retained labels",
+  "note": "accuracy across steps is on different retained-class test sets and is not directly comparable as a fixed-task learning curve",
+  "python": "3.13.5"
+}

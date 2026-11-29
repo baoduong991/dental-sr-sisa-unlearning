@@ -1,0 +1,103 @@
+{
+  "dataset_image_count": {
+    "train": 42,
+    "valid": 12,
+    "test": 6
+  },
+  "overlap": {
+    "stem_train_valid": [],
+    "stem_train_test": [],
+    "stem_valid_test": [],
+    "sha256_train_valid": [],
+    "sha256_train_test": [],
+    "sha256_valid_test": []
+  },
+  "repeats": 8,
+  "forget_class": 8,
+  "timings": [
+    {
+      "run": 1,
+      "localized_seconds": 0.07808865100014373,
+      "scratch_seconds": 1.180834705000052,
+      "speedup": 15.121719864233263,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 2,
+      "localized_seconds": 0.07028881899987027,
+      "scratch_seconds": 1.1227406900000005,
+      "speedup": 15.973247324045559,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 3,
+      "localized_seconds": 0.0703736079999544,
+      "scratch_seconds": 1.1826664929999424,
+      "speedup": 16.80554012522292,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 4,
+      "localized_seconds": 0.07034764899981383,
+      "scratch_seconds": 1.1533372520000285,
+      "speedup": 16.39482297415626,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 5,
+      "localized_seconds": 0.06941268499986109,
+      "scratch_seconds": 1.1234205610001027,
+      "speedup": 16.18465790514156,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 6,
+      "localized_seconds": 0.0702309900000273,
+      "scratch_seconds": 1.136985038000148,
+      "speedup": 16.189221282509415,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 7,
+      "localized_seconds": 0.07102995800005374,
+      "scratch_seconds": 1.1136560290001398,
+      "speedup": 15.678680663154795,
+      "max_probability_difference": 0.0
+    },
+    {
+      "run": 8,
+      "localized_seconds": 0.0683745710000494,
+      "scratch_seconds": 1.0933643749999646,
+      "speedup": 15.990804168982278,
+      "max_probability_difference": 0.0
+    }
+  ],
+  "summary": {
+    "localized_seconds": {
+      "mean": 0.07101836637497172,
+      "sd": 0.002965870187829372,
+      "median": 0.07031823399984205,
+      "min": 0.0683745710000494,
+      "max": 0.07808865100014373
+    },
+    "scratch_seconds": {
+      "mean": 1.1383756428750473,
+      "sd": 0.03183756689820992,
+      "median": 1.1302027995001254,
+      "min": 1.0933643749999646,
+      "max": 1.1826664929999424
+    },
+    "speedup": {
+      "mean": 16.042336788430756,
+      "sd": 0.49796248608079935,
+      "median": 16.087731037061918,
+      "min": 15.121719864233263,
+      "max": 16.80554012522292
+    }
+  },
+  "limitations": [
+    "Filename stem and byte-identical checks do not prove source-radiograph or patient independence",
+    "Repeated timing runs on same hardware are not independent data resamples",
+    "This is classifier-only exact equivalence relative to same architecture, not privacy guarantee"
+  ]
+}

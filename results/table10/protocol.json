@@ -1,0 +1,74 @@
+{
+  "dataset": "Secondpart.rar",
+  "input": "Original grayscale tooth crops 64x64",
+  "split_counts": {
+    "train": {
+      "radiographs": 42,
+      "tooth_crops": 1255
+    },
+    "valid": {
+      "radiographs": 12,
+      "tooth_crops": 378
+    },
+    "test": {
+      "radiographs": 6,
+      "tooth_crops": 178
+    }
+  },
+  "groups": {
+    "2": [
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        4,
+        7,
+        3,
+        6,
+        8
+      ]
+    ],
+    "3": [
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        6,
+        8
+      ]
+    ],
+    "5": [
+      [
+        2,
+        5
+      ],
+      [
+        1
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8
+      ]
+    ]
+  },
+  "forget_class": 8,
+  "repeats": 8,
+  "note": "timings CPU wall-clock classifier only; eight repetitions per configuration; K5 affected shard becomes empty; not directly comparable to prior environment; no patient disjoint verification",
+  "python": "3.13.18"
+}

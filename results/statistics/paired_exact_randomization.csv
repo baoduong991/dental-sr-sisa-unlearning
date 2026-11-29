@@ -1,0 +1,7 @@
+method_a,method_b,metric,observed_difference,exact_two_sided_p,permutations,test
+bicubic_x4,original,accuracy,0.030864197530864224,0.25,64,paired radiograph-cluster prediction-swap randomization
+bicubic_x4,original,macro_f1,0.047428292143298106,0.0625,64,paired radiograph-cluster prediction-swap randomization
+proposed_sr,original,accuracy,-0.006172839506172839,1.0,64,paired radiograph-cluster prediction-swap randomization
+proposed_sr,original,macro_f1,-0.0007598935007075702,0.9375,64,paired radiograph-cluster prediction-swap randomization
+proposed_sr,bicubic_x4,accuracy,-0.03703703703703706,0.5,64,paired radiograph-cluster prediction-swap randomization
+proposed_sr,bicubic_x4,macro_f1,-0.04818818564400568,0.3125,64,paired radiograph-cluster prediction-swap randomization

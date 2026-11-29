@@ -1,0 +1,31 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "groups": [
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      3,
+      6,
+      8
+    ]
+  ],
+  "seed": 42,
+  "input_coco_sha256": {
+    "train": "b00d63c5c7f9a4b2836043e26cc64c9fde7f262004d92e8dd2af7f79b30c90fe",
+    "valid": "88f3dde08b6bde34f71dde36962513b9a3e63b31c2ecf18d44d248c11ba3172f",
+    "test": "3193935f8755edbfbeff631163ebb7cf9c0670e9f6ed19bc2c6a22a37f5a6830"
+  },
+  "script_sha256": "f3cc1f132d44396b38afa37a6fa4c40386f6e0a2481edbe01858055e4aa721bf",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "source_id_status": "filename heuristic only; patient disjointness not proven",
+  "protocol": "fixed-prior class-disjoint independent experts"
+}

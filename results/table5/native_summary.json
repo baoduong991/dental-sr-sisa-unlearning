@@ -1,0 +1,16 @@
+{
+  "bicubic": {
+    "psnr": 39.284791046525996,
+    "ssim": 0.9851388314484287
+  },
+  "proposed_sr": {
+    "psnr": 30.979810429495895,
+    "ssim": 0.8688497283204261
+  },
+  "paired_difference_sr_minus_bicubic": {
+    "psnr": -8.3049806170301,
+    "ssim": -0.11628910312800267
+  },
+  "n_validation_radiographs": 6,
+  "checkpoint_sha256": "85ff9798dfa1b3460b5582e363f8f0cf2e1c1e6d280d82137c7d3b16addd0d90"
+}

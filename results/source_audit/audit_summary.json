@@ -1,0 +1,157 @@
+{
+  "split_counts": {
+    "train": {
+      "radiographs": 42,
+      "tooth_crops": 1255
+    },
+    "valid": {
+      "radiographs": 12,
+      "tooth_crops": 378
+    },
+    "test": {
+      "radiographs": 6,
+      "tooth_crops": 178
+    }
+  },
+  "n_cross_split_pairs": 828,
+  "exact_overlap": [],
+  "perceptual_candidate_count": 262,
+  "perceptual_screen_thresholds": {
+    "phash_distance_max": 12,
+    "dhash_distance_max": 10
+  },
+  "minimum_phash_distance": 6,
+  "minimum_dhash_distance": 2,
+  "top_closest_pairs": [
+    {
+      "split_a": "train",
+      "file_a": "109_jpg.rf.269b38f2525bc24ec6b562d32a9f5aca.jpg",
+      "stem_a": "109",
+      "split_b": "valid",
+      "file_b": "24_jpg.rf.d2758eea915742f2384a14150d52b7fc.jpg",
+      "stem_b": "24",
+      "dhash_distance": 9,
+      "phash_distance": 6
+    },
+    {
+      "split_a": "train",
+      "file_a": "19_jpg.rf.7516f5fee7b632d3ddfbde29338df44b.jpg",
+      "stem_a": "19",
+      "split_b": "valid",
+      "file_b": "77_jpg.rf.73680a55d0dbdc070bb456929c16f6ff.jpg",
+      "stem_b": "77",
+      "dhash_distance": 6,
+      "phash_distance": 8
+    },
+    {
+      "split_a": "train",
+      "file_a": "43_jpg.rf.7861c141fff37f23832c2ae097befdc3.jpg",
+      "stem_a": "43",
+      "split_b": "valid",
+      "file_b": "24_jpg.rf.d2758eea915742f2384a14150d52b7fc.jpg",
+      "stem_b": "24",
+      "dhash_distance": 6,
+      "phash_distance": 8
+    },
+    {
+      "split_a": "train",
+      "file_a": "82_jpg.rf.ada250f6ca89ae7fec781c4569fdef86.jpg",
+      "stem_a": "82",
+      "split_b": "valid",
+      "file_b": "24_jpg.rf.d2758eea915742f2384a14150d52b7fc.jpg",
+      "stem_b": "24",
+      "dhash_distance": 8,
+      "phash_distance": 8
+    },
+    {
+      "split_a": "train",
+      "file_a": "19_jpg.rf.7516f5fee7b632d3ddfbde29338df44b.jpg",
+      "stem_a": "19",
+      "split_b": "valid",
+      "file_b": "24_jpg.rf.d2758eea915742f2384a14150d52b7fc.jpg",
+      "stem_b": "24",
+      "dhash_distance": 11,
+      "phash_distance": 8
+    },
+    {
+      "split_a": "train",
+      "file_a": "63_jpg.rf.f579c7c35b71677246a1965d36bc3ca1.jpg",
+      "stem_a": "63",
+      "split_b": "valid",
+      "file_b": "24_jpg.rf.d2758eea915742f2384a14150d52b7fc.jpg",
+      "stem_b": "24",
+      "dhash_distance": 13,
+      "phash_distance": 8
+    },
+    {
+      "split_a": "train",
+      "file_a": "53_jpg.rf.0091217c9c1812c005771caf1f4c49f9.jpg",
+      "stem_a": "53",
+      "split_b": "test",
+      "file_b": "110_jpg.rf.a66622ece5ed7de70d2dae6dae739065.jpg",
+      "stem_b": "110",
+      "dhash_distance": 5,
+      "phash_distance": 10
+    },
+    {
+      "split_a": "train",
+      "file_a": "109_jpg.rf.269b38f2525bc24ec6b562d32a9f5aca.jpg",
+      "stem_a": "109",
+      "split_b": "valid",
+      "file_b": "28_jpg.rf.429a89a3e8e62fcb6632cee7e986b86b.jpg",
+      "stem_b": "28",
+      "dhash_distance": 6,
+      "phash_distance": 10
+    },
+    {
+      "split_a": "train",
+      "file_a": "114_jpg.rf.44b25e70b9e8e6a8a59e4a1fceeca073.jpg",
+      "stem_a": "114",
+      "split_b": "valid",
+      "file_b": "77_jpg.rf.73680a55d0dbdc070bb456929c16f6ff.jpg",
+      "stem_b": "77",
+      "dhash_distance": 7,
+      "phash_distance": 10
+    },
+    {
+      "split_a": "train",
+      "file_a": "50_jpg.rf.05c0b85f55fbb2f21845270ebeb3f615.jpg",
+      "stem_a": "50",
+      "split_b": "test",
+      "file_b": "48_jpg.rf.af8fc4981c2b8148d9f46672946c72e7.jpg",
+      "stem_b": "48",
+      "dhash_distance": 9,
+      "phash_distance": 10
+    }
+  ],
+  "metadata": {
+    "train": {
+      "year": "2024",
+      "version": "5",
+      "description": "Exported from roboflow.com",
+      "contributor": "",
+      "url": "https://app.roboflow.com/datasets/dental-xg5jl/5",
+      "date_created": "2024-07-15T13:37:14+00:00"
+    },
+    "valid": {
+      "year": "2024",
+      "version": "5",
+      "description": "Exported from roboflow.com",
+      "contributor": "",
+      "url": "https://app.roboflow.com/datasets/dental-xg5jl/5",
+      "date_created": "2024-07-15T13:37:14+00:00"
+    },
+    "test": {
+      "year": "2024",
+      "version": "5",
+      "description": "Exported from roboflow.com",
+      "contributor": "",
+      "url": "https://app.roboflow.com/datasets/dental-xg5jl/5",
+      "date_created": "2024-07-15T13:37:14+00:00"
+    }
+  },
+  "conclusion": "Exact filename-stem, byte and pixel overlap absent",
+  "authoritative_source_id_available": false,
+  "source_radiograph_disjoint_proven": false,
+  "patient_disjoint_proven": false
+}

@@ -1,0 +1,9 @@
+{
+  "dataset_zip_sha256": "e2b139e46af7dc1705c502da4da0fb1be2bef0f09e2fc940dae824db21127b08",
+  "checkpoint_sha256": "85ff9798dfa1b3460b5582e363f8f0cf2e1c1e6d280d82137c7d3b16addd0d90",
+  "images": 107,
+  "torch": "2.10.0+cpu",
+  "opencv": "4.13.0",
+  "edge_definition": "Canny 100,200 Dice",
+  "lpips": "not computed: package unavailable"
+}

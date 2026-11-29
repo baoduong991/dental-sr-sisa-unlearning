@@ -1,0 +1,27 @@
+{
+  "train": {
+    "prediction_agreement": 1.0,
+    "mean_probability_l1": 0.0,
+    "max_probability_abs_diff": 0.0
+  },
+  "valid": {
+    "prediction_agreement": 1.0,
+    "mean_probability_l1": 0.0,
+    "max_probability_abs_diff": 0.0
+  },
+  "test": {
+    "prediction_agreement": 1.0,
+    "mean_probability_l1": 0.0,
+    "max_probability_abs_diff": 0.0
+  },
+  "forget_class": 8,
+  "affected_shard_index": 2,
+  "forgotten_train_count": 123,
+  "retained_train_count": 1132,
+  "initial_train_seconds": 1.6314678150000077,
+  "localized_retrain_seconds": 0.07228615100001434,
+  "full_retrain_seconds": 1.1578785699999798,
+  "speedup_ratio": 16.017986211490914,
+  "scope": "classifier only; no SR forgetting; no privacy guarantee",
+  "MIA": "not performed"
+}

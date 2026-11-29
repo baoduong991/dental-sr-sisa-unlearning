@@ -1,0 +1,9 @@
+R3-06 ESRGAN/SwinIR execution audit — 2026-11-28
+Dataset: /mnt/data/part_01.zip — 107 image files, ZIP integrity OK.
+ESRGAN: /mnt/data/ESRGAN_SRx4_DF2KOST_official-ff704c30.pth — loads as PyTorch checkpoint; 'params' contains 702 tensors.
+SwinIR: /mnt/data/001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth — loads as PyTorch checkpoint; 'params' contains 550 tensors.
+Runtime: PyTorch 2.10.0+cpu; CUDA unavailable.
+Missing: basicsr, timm, official SwinIR network_swinir.py.
+Network: direct HTTPS to raw.githubusercontent.com and pypi.org fails DNS/proxy resolution.
+Execution: checkpoint inspection and dataset integrity completed. Model construction/inference NOT run. No ESRGAN/SwinIR metrics measured. Do not report estimated values.
+Notebook: R3_06_ESRGAN_SwinIR_Checkpoints_Colab.ipynb expects Colab /content, GPU, GitHub clone and pip installation; cannot run as-is here.
