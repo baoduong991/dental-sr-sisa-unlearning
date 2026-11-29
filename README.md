@@ -187,3 +187,9 @@ python experiments/07_source_audit/audit.py \
 ```
 
 The audit checks cross-split duplicates and candidate perceptual matches; it does not establish patient-level independence.
+
+## Model Checkpoints
+
+The model checkpoints used in the experiments are available through [GitHub Releases](https://github.com/baoduong991/dental-sr-sisa-unlearning/releases).
+
+Download the required checkpoints and place them in the corresponding checkpoint directory before running the experiments.
