@@ -2,8 +2,6 @@
 
 ## Experimental Results
 
-Results reported in the revised manuscript (SNCS-D-26-03325).
-
 ### Table 5. Super-resolution performance comparison
 
 Evaluation on six held-out radiographs from Subset 3.
